@@ -20,21 +20,6 @@
 
 ## Cấu trúc dự án
 
-=======
----
-Thông tin dự án
-Sinh viên thực hiện: Nguyễn Phạm Quang Trà
-Số điện thoại: 0329819893
-Email: `tranpq230503@tvu-onschool.edu.vn`
-Giảng viên hướng dẫn: TS. Nguyễn Nhứt Lam
-Giới thiệu dự án
-iStore là website thương mại điện tử chuyên bán các sản phẩm Apple được phát triển bằng ASP.NET Core MVC 8, C# .NET 8.
-Công nghệ sử dụng:
-ASP.NET Core MVC 8, C# .NET 8
-Entity Framework Core 8 + ASP.NET Core Identity
-SQL Server / LocalDB
-Bootstrap 5, Bootstrap Icons, custom CSS/JS (gradient, animation, glassmorphism)
-Cấu trúc dự án
 
 src/
 ├── Areas/Admin/           # Khu vực quản trị: Dashboard, Categories, Products, Orders, Customers, Statistics
