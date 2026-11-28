@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-\---
+
 
 ## Thông tin dự án
 
@@ -36,8 +35,7 @@ Entity Framework Core 8 + ASP.NET Core Identity
 SQL Server / LocalDB
 Bootstrap 5, Bootstrap Icons, custom CSS/JS (gradient, animation, glassmorphism)
 Cấu trúc dự án
->>>>>>> 733225fafa10686679b8161b9ae757a93e9bbb46
-```text
+
 src/
 ├── Areas/Admin/           # Khu vực quản trị: Dashboard, Categories, Products, Orders, Customers, Statistics
 ├── Controllers/           # Home, Account, Product, Cart, Checkout, Order, Profile
@@ -57,7 +55,7 @@ thesis/bài báo cáo
 
 progress-report/tiến độ
 ```
-<<<<<<< HEAD
+
 
 ## Chức năng nổi bật
 
@@ -129,5 +127,4 @@ Database Engine: SQL Server / LocalDB
 ORM: Entity Framework Core 8
 Authentication: ASP.NET Core Identity
 SQL Script: `Database
----
->>>>>>> 733225fafa10686679b8161b9ae757a93e9bbb46
+
